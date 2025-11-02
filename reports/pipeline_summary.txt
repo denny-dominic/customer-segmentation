@@ -1,0 +1,20 @@
+Customer Segmentation Pipeline Summary
+==================================================
+
+Execution Date: 2025-10-11 21:24:17
+Working Directory: C:\Users\preet\OneDrive\Desktop\Portfolios\Denny\customer-segmentation-uk
+
+Files Generated:
+--------------------
+- cleaned_retail.csv: 37266.60 KB
+- customer_segments.csv: 136.80 KB
+- segment_monthly_revenue.csv: 2.12 KB
+- segment_summary.csv: 0.44 KB
+
+Pipeline Status: COMPLETED SUCCESSFULLY
+
+Next Steps:
+1. Review the generated CSV files in data/processed/
+2. Use the data to create Tableau visualizations
+3. Implement marketing strategies based on segments
+4. Monitor segment performance over time
